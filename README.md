@@ -4,7 +4,7 @@
   <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=pavithradevi2411"><img src="https://www.gitskins.com/api/section/hero?username=pavithradevi2411&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F205867688%3Fv%3D4" alt="pavithradevi2411 hero visual" /></a>
 </p>
 
-**pavithradevi2411** · Frontend or full-stack engineer
+**pavithradevi2411** · cybersecurity engineer
 
 ## About
 
